@@ -6,7 +6,6 @@ func move_background(target: Vector2):
 
 
 func _on_car_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> void:
-	print("hi")
 	if event is InputEventMouseButton:
 		if event.button_index == MOUSE_BUTTON_LEFT:
 			if event.pressed:
@@ -17,5 +16,4 @@ func _on_car_input_event(viewport: Node, event: InputEvent, shape_idx: int) -> v
 
 
 func _on_car_mouse_entered() -> void:
-	print("hi2?")
 	pass # Replace with function body.
